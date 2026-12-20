@@ -1,6 +1,8 @@
 {
   "version": "2.16.0",
   "release_notes_url": "https://github.com/uchihast/pyNuD-installer/releases/tag/v2.16.0",
+  "macos_pkg_url": "https://github.com/uchihast/pyNuD-installer/releases/download/v2.16.0/pyNuD-2.16.0_pkg_installer.pkg",
+  "macos_pkg_sha256": "c189865296d179ed472503e01acf9d92d41670770e50f0638ee743cee0fd570a",
   "windows_setup_url": "https://github.com/uchihast/pyNuD-installer/releases/download/v2.16.0/pyNuD-v2_16_0-setup-win64.exe",
   "windows_setup_sha256": "fe58750effb04b82bb308da4dec2851b6238074142dfbd0ad8f5958f90f55920"
 }
